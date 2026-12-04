@@ -3,7 +3,6 @@
   "version": "0.1.0",
   "description": "CLI to convert Markdown text or files into Telegram MarkdownV2 format using telegramify-markdown.",
   "type": "module",
-  "module": "src/index.ts",
   "bin": {
     "markdownv2": "./dist/cli.js"
   },
