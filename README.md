@@ -26,12 +26,12 @@ cat file.md | markdownv2
 
 ### Options
 
-| Option | Description |
-| --- | --- |
-| `-f, --file <path>` | Read Markdown from a file. |
+| Option                  | Description                                                                      |
+| ----------------------- | -------------------------------------------------------------------------------- |
+| `-f, --file <path>`     | Read Markdown from a file.                                                       |
 | `-s, --strategy <mode>` | Strategy for unsupported tags: `escape`, `remove`, or `keep`. Default: `escape`. |
-| `-h, --help` | Show usage and exit. |
-| `-v, --version` | Print version and exit. |
+| `-h, --help`            | Show usage and exit.                                                             |
+| `-v, --version`         | Print version and exit.                                                          |
 
 ### Examples
 

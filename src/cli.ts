@@ -74,9 +74,7 @@ function parseArgs(argv: string[]): ParsedArgs {
         throw new UsageError(`Missing value after ${arg}`);
       }
       if (!isStrategy(next)) {
-        throw new UsageError(
-          `Invalid strategy "${next}". Expected one of: escape, remove, keep`,
-        );
+        throw new UsageError(`Invalid strategy "${next}". Expected one of: escape, remove, keep`);
       }
       out.strategy = next;
       i++;
@@ -85,9 +83,7 @@ function parseArgs(argv: string[]): ParsedArgs {
     if (arg.startsWith("--strategy=")) {
       const value = arg.slice("--strategy=".length);
       if (!isStrategy(value)) {
-        throw new UsageError(
-          `Invalid strategy "${value}". Expected one of: escape, remove, keep`,
-        );
+        throw new UsageError(`Invalid strategy "${value}". Expected one of: escape, remove, keep`);
       }
       out.strategy = value;
       continue;
@@ -147,9 +143,7 @@ async function main(argv: string[]): Promise<number> {
 
   if (parsed.file !== undefined) {
     if (parsed.positional.length > 0) {
-      process.stderr.write(
-        "error: provide either --file or a text argument, not both\n",
-      );
+      process.stderr.write("error: provide either --file or a text argument, not both\n");
       return 2;
     }
     try {
@@ -164,9 +158,7 @@ async function main(argv: string[]): Promise<number> {
   } else if (!stdinIsTTY) {
     input = await readStdin();
   } else {
-    process.stderr.write(
-      "error: no input provided\n\n" + HELP_TEXT,
-    );
+    process.stderr.write("error: no input provided\n\n" + HELP_TEXT);
     return 2;
   }
 
