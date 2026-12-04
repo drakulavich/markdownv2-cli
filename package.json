@@ -16,7 +16,7 @@
     "build": "bun build ./src/cli.ts --outfile ./dist/cli.js --target bun",
     "typecheck": "bun check --no-script",
     "start": "bun run src/cli.ts",
-    "test": "bun test --randomize",
+    "test": "bun test --randomize --parallel",
     "prepublishOnly": "bun run typecheck && bun run build",
     "lint": "bun fmt --check && biome ci && knip --include files,exports,types",
     "fmt": "bun fmt",
@@ -42,8 +42,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.3",
     "@types/bun": "latest",
-    "knip": "6.38.0",
-    "typescript": "^5.6.0"
+    "knip": "6.38.0"
   },
   "engines": {
     "bun": ">=1.1.0"
