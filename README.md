@@ -26,12 +26,12 @@ cat file.md | markdownv2
 
 ### Options
 
-| Option | Description |
-| --- | --- |
-| `-f, --file <path>` | Read Markdown from a file. |
+| Option                  | Description                                                                      |
+| ----------------------- | -------------------------------------------------------------------------------- |
+| `-f, --file <path>`     | Read Markdown from a file.                                                       |
 | `-s, --strategy <mode>` | Strategy for unsupported tags: `escape`, `remove`, or `keep`. Default: `escape`. |
-| `-h, --help` | Show usage and exit. |
-| `-v, --version` | Print version and exit. |
+| `-h, --help`            | Show usage and exit.                                                             |
+| `-v, --version`         | Print version and exit.                                                          |
 
 ### Examples
 
@@ -53,8 +53,7 @@ markdownv2 -s remove --file README.md
 
 ```bash
 bun install
-bun run typecheck
-bun test
+bun run check
 bun run start -- "**hello**"
 bun run build
 ```
@@ -79,7 +78,7 @@ To cut a release:
 1. Bump `version` in `package.json` and merge to `main`.
 2. Either create a GitHub release for the new tag, or trigger the workflow manually from the Actions tab.
 
-The workflow runs `bun install --frozen-lockfile`, `bun run typecheck`, `bun test`, `bun run build`, then `npm publish --access public`.
+The workflow runs `bun install --frozen-lockfile`, `bun run typecheck`, `bun run test`, `bun run build`, then `npm publish --access public`.
 
 ## License
 
